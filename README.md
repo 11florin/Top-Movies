@@ -37,9 +37,9 @@ Store.java # Stores and manages an array of Movie objects
 ---
 
 ## ▶️ How to Run
-1. Clone this repository:
+1. Clone this repository: 
    ```bash
-   git clone https:
+   git clone https: https://github.com/11florin/Top-Movies.git
 
 
    ************************IMDB****************************
